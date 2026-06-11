@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:apps="http://schemas.google.com/apps/2006">
+  <entry>
+    <category term="filter"/>
+    <apps:property name="from" value="tommyreynolds@yahoo.com OR oldest.software.guy@gmail.com"/>
+    <apps:property name="label" value="SASE"/>
+    <apps:property name="shouldArchive" value="true"/>
+  </entry>
+  <entry>
+    <category term="filter"/>
+    <apps:property name="hasTheWord" value="-{&quot;&quot;}"/>
+    <apps:property name="label" value="Spam"/>
+    <apps:property name="shouldArchive" value="true"/>
+  </entry>
+</feed>
