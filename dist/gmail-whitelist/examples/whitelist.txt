@@ -1,4 +1,0 @@
-# Example whitelist file
-SASE tommyreynolds@yahoo.com oldest.software.guy@gmail.com
-Family jeane.reynolds@example.com charles.reynolds@example.com
-GitHub no-reply@github.com
